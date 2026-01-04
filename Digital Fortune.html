@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Digital Fortune App</title>
+  <!-- Link to CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Title -->
+    <h1>🔮 Digital Fortune App</h1>
+
+    <!-- Instruction -->
+    <p>How are you feeling today?</p>
+
+    <!-- Mood dropdown -->
+    <select id="mood">
+      <option value="">-- Choose your mood --</option>
+      <option value="happy">😊 Happy</option>
+      <option value="sad">😔 Sad</option>
+      <option value="stressed">😵 Stressed</option>
+      <option value="bored">😐 Bored</option>
+      <option value="excited">😎 Excited</option>
+    </select>
+
+    <!-- Button to get fortune -->
+    <button id="getFortuneBtn">Get My Fortune</button>
+
+    <!-- Box where fortune will appear -->
+    <div id="fortune" class="fortune-box"></div>
+  </div>
+
+  <!-- Link to JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
